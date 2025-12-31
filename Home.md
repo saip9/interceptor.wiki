@@ -53,6 +53,67 @@ logger = logging.getLogger(__name__)
 - Now you can use logger.info("something happened") to record messages!
 
 
+app = FastAPI(title="Interceptor",
+              description="API Security Gateway with Behavior Analysis",
+              version="1.0.0",
+              docs_url="/api/docs",
+)
+
+
+
+
+# Add the CORS middleware (allows dashboard to connect)
+app.add_middleware(
+    CORSMiddleware,
+    # React dashboard
+    allow_origins=["http://localhost:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+
+
+# Starting up and shutting down interceptor tool
+
+@app.on_event("startup")
+async def startup_event():
+    """Run when the application starts"""
+    logger.info("=" * 50)
+    logger.info("Interceptor Gateway Starting Up")
+    logger.info("=" * 50)
+    # TODO: Initialize database connections
+    logger.info("Gateway ready to accept requests")
+
+
+
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    """Run when the application shuts down"""
+    logger.info("Interceptor Gateway Shutting Down")
+    # TODO: Close database connections
+
+
+
+
+# Basic Endpoint
+
+@app.get("/")
+async def root():
+    """Root endpoint - welcome message"""
+    return {
+        "message": "Welcome to Interceptor Gateway",
+        "version": "1.0.0",
+        "docs": "/docs",
+        "health": "/health"
+    }
+
+
+
+
+
 
 
 
