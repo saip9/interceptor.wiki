@@ -110,6 +110,41 @@ async def root():
         "health": "/health"
     }
 
+@app.get("/health")
+async def health_check():
+    """Health check endpoint"""
+    return {
+        "status": "healthy",
+        "service": "interceptor-gateway",
+        "timestamp": datetime.utcnow().isoformat()
+    }
+
+@app.get("/api/test")
+async def test_endpoint(request: Request):
+    """Test endpoint to verify gateway is working"""
+    return {
+        "message": "Gateway is working!",
+        "client_ip": request.client.host,
+        "path": request.url.path,
+        "method": request.method,
+        "timestamp": datetime.utcnow().isoformat()
+    }
+
+
+
+# Create the database configuration
+
+__init__.py
+
+Empty file to make it a python packet
+
+
+Now create database.py
+
+
+
+
+
 
 
 
