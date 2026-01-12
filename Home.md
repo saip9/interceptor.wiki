@@ -1,8 +1,8 @@
 
 # [interceptor]
 
-<!-- PROJECT LOGO/BANNER - Replace with your project's banner image -->
-![Project Banner](https://drive.google.com/file/d/1UWPiqkaPggvSxw2i1KjGVJspL-4kTDr8/view?usp=sharing)
+https://drive.google.com/file/d/1UWPiqkaPggvSxw2i1KjGVJspL-4kTDr8/view?usp=sharing
+
 
 <!-- SHORT TAGLINE - One sentence describing your project -->
 **[Brief one-line description of what your project does]**
