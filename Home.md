@@ -1,4 +1,4 @@
-![interceptor logo](https://github.com/user-attachments/assets/cd862e0e-029e-4b8d-a2be-54fee422437e)
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/d39d8504-0357-4a16-b091-ff15eccc1d2b" />
 
 
 <!-- SHORT TAGLINE - One sentence describing your project -->
