@@ -1,4 +1,4 @@
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/d39d8504-0357-4a16-b091-ff15eccc1d2b" />
+<img width="1024" height="377" alt="image" src="https://github.com/user-attachments/assets/00443ca2-4cf2-422d-b68c-7bcf54e7289c" />
 
 
 <!-- SHORT TAGLINE - One sentence describing your project -->
