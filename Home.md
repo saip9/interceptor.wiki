@@ -1,4 +1,4 @@
-![alt](https://i.imgur.com/Uq28jX5.png)
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/dc915111-7d3a-48e3-8771-7d311af86e2e" />
 
 
 <!-- SHORT TAGLINE - One sentence describing your project -->
