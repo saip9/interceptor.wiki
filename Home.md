@@ -1,8 +1,12 @@
 <img width="1024" height="377" alt="image" src="https://github.com/user-attachments/assets/00443ca2-4cf2-422d-b68c-7bcf54e7289c" />
 
+1. (Fill in the blank with hyperlink to section in the wiki)
+2. (Fill in the blank with hyperlink to section in the wiki)
+3. (Fill in the blank with hyperlink to section in the wiki)
+4. (Fill in the blank with hyperlink to section in the wiki)
+5. (Fill in the blank with hyperlink to section in the wiki)
 
-<!-- SHORT TAGLINE - One sentence describing your project -->
-**[Brief one-line description of what your project does]**
+## What is Interceptor?
 
 
 
