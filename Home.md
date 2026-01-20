@@ -28,9 +28,39 @@ Interceptor is an API security gateway that acts as an intelligent security laye
 - Security Frameworks: MITRE ATT&CK, NIST RMF
 
 
+## What is Interceptor for?
+
+Interceptor is designed for organizations that need to protect their APIs from security threats while maintaining performance and scalability.
+
+### Primary Use Cases:
+1. API Security for SaaS Platforms
+   1. Protect customer-facing APIs from abuse
+   2. Prevent account takeover attacks
+   3. Detect unusual access patterns
+
+2. Security Operations Centers (SOCs)
+   1. Real-time monitoring of API traffic
+   2. Automated threat detection and alerting
+   3. Compliance reporting (NIST, MITRE ATT&CK)
+
+3. Microservices Protection
+   1. Centralized security for distributed architectures
+   2. Consistent authentication and authorization
+   3. Cross-service rate limiting
+
+4. Compliance and Audit Requirements
+   1. Complete audit trail of all API requests 
+   2. Behavioral analysis for anomaly detection
+   3. Automated security reporting
 
 
 
+## Who should user Interceptor?
+
+- DevOps/Platform Teams - Securing internal and external APIs
+- Security Teams - Monitoring and threat detection
+- Compliance Officers - Audit trails and reporting
+- API Product Managers - Protecting customer-facing services
 
 
 
