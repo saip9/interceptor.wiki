@@ -8,6 +8,25 @@
 
 ## What is Interceptor?
 
+Interceptor is an API security gateway that acts as an intelligent security layer between client applications and backend services. Built with Python (FastAPI) and machine learning (PyTorch), it monitors, analyzes, and protects API traffic in real-time.
+
+### Core Components:
+
+- API Gateway - FastAPI-based reverse proxy that intercepts all API requests
+- ML Service - PyTorch-powered anomaly detection engine that identifies suspicious behavior
+- Data Layer - Redis for caching and rate limiting, Cassandra for time-series logs, MySQL for structured data
+- Dashboard - React-based monitoring interface for real-time visibility and alert management
+
+### Technology Stack:
+
+- Backend: Python 3.11, FastAPI, Uvicorn
+- Machine Learning: PyTorch, scikit-learn
+- Databases: Redis (caching), Cassandra (logs), MySQL (user data)
+- Authentication: Auth0 (OAuth2/JWT)
+- Frontend: React, TypeScript
+- Infrastructure: Docker, AWS (ECS/EKS)
+- Security Frameworks: MITRE ATT&CK, NIST RMF
+
 
 
 
