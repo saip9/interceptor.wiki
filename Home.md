@@ -94,11 +94,74 @@ How APIs are vulnerable:
 
 Interceptors Solution:
 
-   - 
-   -
-   -
-   - 
+   - Monitors data transfer volumes per user
+   - Detects unusual download patterns (accessing endpoints rarely used)
+   - ML model identifies deviations from normal behavior
+   - Real-time alerts for potential data theft
 
+3. API Abuse and DDoS
+- The Issue: Attackers overwhelm APIs with requests, causing service degradation or outages.
+
+How APIs are vulnerable:
+
+   - Public endpoints are easy targets
+   - Distributed attacks bypass IP-based blocking
+   - Traditional rate limiting is too rigid
+
+Interceptor's Solution:
+
+   - Intelligent rate limiting per user, endpoint, and time window
+   - Circuit breaker pattern prevents cascade failures
+   - Redis-based distributed rate limiting
+   - Automatic throttling during attacks
+
+4. Insufficient Visibility and Logging
+- The Issue: Security teams lack visibility into API usage patterns and can't investigate incidents.
+
+How APIs are vulnerable:
+
+   - Logs are scattered across services
+   - No centralized view of user behavior
+   - Difficult to reconstruct attack timelines
+
+Interceptor's Solution:
+
+   - Centralized logging of all API requests to Cassandra
+   - Time-series analysis for behavior patterns
+   - Complete audit trail with request/response details
+   - Dashboard for real-time monitoring
+
+5. Zero-Day and Unknown Attacks
+- The Issue: Signature-based security tools can't detect new attack types.
+
+How APIs are vulnerable:
+
+   - New attack techniques emerge constantly
+   - Rule-based systems need manual updates
+   - Attackers evolve faster than security patches
+
+Interceptor's Solution:
+
+   - Unsupervised ML detects anomalies without prior knowledge
+   - Behavioral baselines adapt to legitimate usage changes
+   - Identifies suspicious patterns rather than known signatures
+   - Continuous learning from traffic patterns
+
+6. Slow Incident Response
+- The Issue: Security incidents are discovered hours or days after they occur.
+
+How APIs are vulnerable:
+
+   - Manual log analysis is time-consuming
+   - Alerts are scattered across tools
+   - Investigation requires correlating multiple data sources
+
+Interceptor's Solution:
+
+   - Real-time anomaly detection (sub-second response)
+   - Automated alerting to security teams
+   - Centralized dashboard for investigation
+   - Pre-built queries for common attack patterns
 
 
 
