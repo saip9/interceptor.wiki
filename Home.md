@@ -62,6 +62,20 @@ Interceptor is designed for organizations that need to protect their APIs from s
 - Compliance Officers - Audit trails and reporting
 - API Product Managers - Protecting customer-facing services
 
+## What problem does Interceptor solve?
+
+Modern applications rely heavily on APIs, but traditional security measures are often insufficient. Interceptor addresses critical API security challenges.
+
+Problems Solved:
+1. Credential Stuffing and Account Takeover
+- The Issue: Attackers use stolen credentials to access user accounts, often trying thousands of username/password combinations.
+
+How APIs are vulnerable:
+
+   - Login endpoints are publicly accessible
+   - Traditional firewalls can't distinguish legitimate from malicious login attempts
+   - Rate limiting alone isn't enough (attackers use distributed IPs)
+
 
 
 
