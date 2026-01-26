@@ -76,6 +76,30 @@ How APIs are vulnerable:
    - Traditional firewalls can't distinguish legitimate from malicious login attempts
    - Rate limiting alone isn't enough (attackers use distributed IPs)
 
+Interceptor's Solution:
+
+   - ML-based behavioral analysis detects abnormal login patterns
+   - Rate limiting prevents brute force attacks
+   - Real-time alerting when suspicious activity is detected
+   - Automatic blocking of compromised accounts
+
+2. Data Exfiltration
+- The Issue: Compromised accounts or malicious insiders download large amounts of sensitive data.
+
+How APIs are vulnerable:
+
+   - Valid credentials bypass traditional security
+   - Large data downloads appear legitimate
+   - Detection often happens too late
+
+Interceptors Solution:
+
+   - 
+   -
+   -
+   - 
+
+
 
 
 
